@@ -1,0 +1,28 @@
+site_name: My portfolio site
+
+nav:
+  - Home: index.md
+  - Week 1 activity:
+      - Day 1: Week 1 activity/day 1.md
+      - Day 2: Week 1 activity/day 2.md
+      - Day 3: Week 1 activity/day 3.md
+      - Day 4: Week 1 activity/day 4.md
+      - Day 5: Week 1 activity/day 5.md
+  - Week 2 activity:
+      - Day 1: Week 2 activity/day 1.md
+      - Day 2: Week 2 activity/day 2.md
+      - Day 3: Week 2 activity/day 3.md
+      - Day 4: Week 2 activity/day 4.md
+      - Day 5: Week 2 activity/day 5.md
+  - Week 3 activity:
+      - Day 1: Week 3 activity/day 1.md
+      - Day 2: Week 3 activity/day 2.md
+      - Day 3: Week 3 activity/day 3.md
+      - Day 4: Week 3 activity/day 4.md
+      - Day 5: Week 3 activity/day 5.md
+  - Week 4 activity:
+      - Day 1: Week 4 activity/day 1.md
+      - Day 2: Week 4 activity/day 2.md
+      - Day 3: Week 4 activity/day 3.md
+      - Day 4: Week 4 activity/day 4.md
+      - Day 5: Week 4 activity/day 5.md
